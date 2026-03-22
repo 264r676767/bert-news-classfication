@@ -153,6 +153,7 @@ model_saved_dic/
 saved_dic/
 save_models/
 models_quantize/
+distillation_metrics/
 
 # Data files (large datasets - DO NOT UPLOAD)
 data/
